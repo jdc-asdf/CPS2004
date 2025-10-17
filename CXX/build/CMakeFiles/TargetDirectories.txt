@@ -1,0 +1,3 @@
+/home/julian/Proj/oop/CXX/build/CMakeFiles/studentsapp.dir
+/home/julian/Proj/oop/CXX/build/CMakeFiles/edit_cache.dir
+/home/julian/Proj/oop/CXX/build/CMakeFiles/rebuild_cache.dir
